@@ -43,8 +43,10 @@ html{scroll-behavior:smooth}
 .seal:hover{transform:rotate(8deg) scale(1.08);filter:drop-shadow(0 0 18px rgba(228,201,127,.55))}
 .cover{transition:transform .6s}
 .cover:hover{transform:perspective(900px) rotateY(-7deg) scale(1.03)}
-.book-listings{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-@media (max-width: 600px){.book-listings{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.book-listings .card{padding:12px}}
+.book-listings{grid-template-columns:repeat(2,minmax(0,1fr))}
+.book-listings>*{min-width:0}
+.book-listings .card{min-width:0}
+@media (max-width: 600px){.book-listings{gap:12px}.book-listings .card{padding:8px}.book-listings .card .btn{padding:10px 6px !important}}
 @keyframes rise{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
 @keyframes shine{to{background-position:-200% 0}}
