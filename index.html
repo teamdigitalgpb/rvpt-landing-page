@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>Real Valuable Practical Training</title>
 <meta name="description" content="Real Valuable Practical Training: build your organization and scale your revenue with J.C. Banks' Leader's Handbook.">
-<link rel="canonical" href="https://resources.thescalableleader.net/">
+<link rel="canonical" href="https://rvpt.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Real Valuable Practical Training">
 <meta property="og:description" content="The Leader's Handbook: build your organization and scale your revenue.">
-<meta property="og:url" content="https://resources.thescalableleader.net/">
-<meta property="og:image" content="https://resources.thescalableleader.net/assets/8d4059582b68e2e3d50edb5863d35b4c.png">
+<meta property="og:url" content="https://rvpt.pages.dev/">
+<meta property="og:image" content="https://rvpt.pages.dev/assets/8d4059582b68e2e3d50edb5863d35b4c.png">
 <meta name="twitter:card" content="summary_large_image">
 <script src="./_runtime/react.js"></script>
 <script src="./_runtime/react-dom.js"></script>
@@ -43,6 +43,8 @@ html{scroll-behavior:smooth}
 .seal:hover{transform:rotate(8deg) scale(1.08);filter:drop-shadow(0 0 18px rgba(228,201,127,.55))}
 .cover{transition:transform .6s}
 .cover:hover{transform:perspective(900px) rotateY(-7deg) scale(1.03)}
+.book-listings{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+@media (max-width: 600px){.book-listings{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.book-listings .card{padding:12px}}
 @keyframes rise{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
 @keyframes shine{to{background-position:-200% 0}}
@@ -95,7 +97,7 @@ html{scroll-behavior:smooth}
       <p class="rv" style="margin: 0 0 16px; font-size: 12px; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase; color: #7A5A17">The books</p>
       <h2 class="rv" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(36px, 5vw, 58px); line-height: 1.1">Four editions. <em>One course.</em></h2>
       <p class="rv" style="margin: 20px 0 0; max-width: 620px; color: #3D4756">Every edition is 105 pages, US Letter (8.5 × 11 in), with a matte cover. Choose your interior and binding.</p>
-      <div style="margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px">
+      <div class="book-listings" style="margin-top: 56px; display: grid; gap: 24px">
         <div class="rv" style="display: grid"><article class="card" style="display: flex; flex-direction: column; background: #FFFDF8; border: 1px solid rgba(122,90,23,0.22); padding: 20px">
           <div style="position: relative">
             <img src="./assets/8d4059582b68e2e3d50edb5863d35b4c.png" alt="Leader's Handbook cover, colour edition, perfect bound" style="display: block; width: 100%; height: auto; box-shadow: 0 16px 32px rgba(13,27,42,0.22)">
